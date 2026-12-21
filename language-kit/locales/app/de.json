@@ -1,0 +1,10 @@
+{
+  "demo": {
+    "title": "Sprachdemo",
+    "intro": "Ändere die Sprache, um zu sehen, wie sich Text, Zahlen, Datumsangaben und Layout anpassen.",
+    "today": "Heute ist der {{date}}",
+    "price": "Preis: {{price}}",
+    "files_one": "{{count, number}} Datei bereit",
+    "files_other": "{{count, number}} Dateien bereit"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "action": {
+    "ok": "OK",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "add": "追加",
+    "remove": "取り除く",
+    "close": "閉じる",
+    "done": "完了",
+    "back": "戻る",
+    "next": "次へ",
+    "continue": "続ける",
+    "skip": "スキップ",
+    "retry": "もう一度試す",
+    "search": "検索",
+    "clear": "クリア",
+    "share": "共有",
+    "copy": "コピー",
+    "open": "開く",
+    "yes": "はい",
+    "no": "いいえ",
+    "restart": "再起動"
+  },
+  "status": {
+    "loading": "読み込み中…",
+    "saving": "保存中…",
+    "saved": "保存しました",
+    "copied": "コピーしました",
+    "empty": "まだ何もありません",
+    "noResults": "見つかりませんでした",
+    "offline": "オフラインです"
+  },
+  "error": {
+    "title": "問題が発生しました",
+    "generic": "もう一度お試しください。",
+    "network": "インターネット接続を確認して、もう一度お試しください。",
+    "storageFull": "空き容量が足りません。",
+    "notFound": "見つかりません",
+    "saveFailed": "保存できませんでした。もう一度お試しください。",
+    "loadFailed": "読み込めませんでした。もう一度お試しください。",
+    "required": "この項目は必須です",
+    "invalid": "入力内容を確認してください"
+  },
+  "dialog": {
+    "deleteTitle": "削除しますか？",
+    "deleteMessage": "この操作は取り消せません。",
+    "discardTitle": "変更を破棄しますか？",
+    "discardMessage": "変更内容は保存されません。",
+    "discard": "破棄"
+  },
+  "permission": {
+    "title": "許可が必要です",
+    "message": "この機能を使うには、スマートフォンの設定でアクセスを許可してください。",
+    "openSettings": "設定を開く"
+  },
+  "settings": {
+    "title": "設定",
+    "language": "言語",
+    "theme": "テーマ",
+    "themeLight": "ライト",
+    "themeDark": "ダーク",
+    "themeSystem": "端末の設定に合わせる",
+    "notifications": "通知",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "about": "このアプリについて",
+    "version": "バージョン {{version}}",
+    "rate": "アプリを評価",
+    "support": "サポートに問い合わせる"
+  },
+  "language": {
+    "title": "言語を選択",
+    "subtitle": "後から設定で変更できます。",
+    "search": "言語を検索",
+    "noMatch": "“{{query}}”に一致する言語はありません",
+    "restartTitle": "再起動が必要です",
+    "restartMessage": "レイアウトの向きを変えるには、アプリの再起動が必要です。",
+    "reopenMessage": "言語の変更を完了するには、アプリを閉じてもう一度開いてください。"
+  },
+  "count": {
+    "items_other": "{{count, number}}件",
+    "selected_other": "{{count, number}}件を選択中"
+  },
+  "date": {
+    "today": "今日",
+    "yesterday": "昨日",
+    "tomorrow": "明日"
+  }
+}

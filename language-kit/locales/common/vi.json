@@ -1,0 +1,91 @@
+{
+  "action": {
+    "ok": "OK",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "edit": "Sửa",
+    "add": "Thêm",
+    "remove": "Gỡ bỏ",
+    "close": "Đóng",
+    "done": "Xong",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "continue": "Tiếp tục",
+    "skip": "Bỏ qua",
+    "retry": "Thử lại",
+    "search": "Tìm kiếm",
+    "clear": "Xóa hết",
+    "share": "Chia sẻ",
+    "copy": "Sao chép",
+    "open": "Mở",
+    "yes": "Có",
+    "no": "Không",
+    "restart": "Khởi động lại"
+  },
+  "status": {
+    "loading": "Đang tải…",
+    "saving": "Đang lưu…",
+    "saved": "Đã lưu",
+    "copied": "Đã sao chép",
+    "empty": "Chưa có gì ở đây",
+    "noResults": "Không có kết quả",
+    "offline": "Bạn đang ngoại tuyến"
+  },
+  "error": {
+    "title": "Đã xảy ra lỗi",
+    "generic": "Vui lòng thử lại.",
+    "network": "Hãy kiểm tra kết nối internet rồi thử lại.",
+    "storageFull": "Không đủ dung lượng lưu trữ.",
+    "notFound": "Không tìm thấy",
+    "saveFailed": "Không lưu được. Vui lòng thử lại.",
+    "loadFailed": "Không tải được. Vui lòng thử lại.",
+    "required": "Bắt buộc điền mục này",
+    "invalid": "Vui lòng kiểm tra lại nội dung đã nhập"
+  },
+  "dialog": {
+    "deleteTitle": "Xóa mục này?",
+    "deleteMessage": "Bạn không thể hoàn tác thao tác này.",
+    "discardTitle": "Bỏ các thay đổi?",
+    "discardMessage": "Các thay đổi của bạn sẽ không được lưu.",
+    "discard": "Bỏ thay đổi"
+  },
+  "permission": {
+    "title": "Cần cấp quyền",
+    "message": "Để dùng tính năng này, hãy cho phép truy cập trong phần cài đặt của điện thoại.",
+    "openSettings": "Mở cài đặt"
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "language": "Ngôn ngữ",
+    "theme": "Giao diện",
+    "themeLight": "Sáng",
+    "themeDark": "Tối",
+    "themeSystem": "Theo điện thoại",
+    "notifications": "Thông báo",
+    "privacy": "Chính sách quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "about": "Giới thiệu",
+    "version": "Phiên bản {{version}}",
+    "rate": "Đánh giá ứng dụng",
+    "support": "Liên hệ hỗ trợ"
+  },
+  "language": {
+    "title": "Chọn ngôn ngữ của bạn",
+    "subtitle": "Bạn có thể thay đổi sau trong phần Cài đặt.",
+    "search": "Tìm ngôn ngữ",
+    "noMatch": "Không có ngôn ngữ nào khớp với “{{query}}”",
+    "restartTitle": "Cần khởi động lại",
+    "restartMessage": "Ứng dụng cần khởi động lại để đổi hướng bố cục.",
+    "reopenMessage": "Hãy đóng rồi mở lại ứng dụng để hoàn tất việc đổi ngôn ngữ."
+  },
+  "count": {
+    "items_other": "{{count, number}} mục",
+    "selected_other": "Đã chọn {{count, number}} mục"
+  },
+  "date": {
+    "today": "Hôm nay",
+    "yesterday": "Hôm qua",
+    "tomorrow": "Ngày mai"
+  }
+}

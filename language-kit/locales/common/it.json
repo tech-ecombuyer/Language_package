@@ -1,0 +1,95 @@
+{
+  "action": {
+    "ok": "OK",
+    "cancel": "Annulla",
+    "save": "Salva",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "add": "Aggiungi",
+    "remove": "Rimuovi",
+    "close": "Chiudi",
+    "done": "Fatto",
+    "back": "Indietro",
+    "next": "Avanti",
+    "continue": "Continua",
+    "skip": "Salta",
+    "retry": "Riprova",
+    "search": "Cerca",
+    "clear": "Cancella",
+    "share": "Condividi",
+    "copy": "Copia",
+    "open": "Apri",
+    "yes": "Sì",
+    "no": "No",
+    "restart": "Riavvia"
+  },
+  "status": {
+    "loading": "Caricamento…",
+    "saving": "Salvataggio…",
+    "saved": "Salvato",
+    "copied": "Copiato",
+    "empty": "Ancora niente qui",
+    "noResults": "Nessun risultato",
+    "offline": "Sei offline"
+  },
+  "error": {
+    "title": "Qualcosa è andato storto",
+    "generic": "Riprova.",
+    "network": "Controlla la connessione a Internet e riprova.",
+    "storageFull": "Spazio di archiviazione insufficiente.",
+    "notFound": "Non trovato",
+    "saveFailed": "Impossibile salvare. Riprova.",
+    "loadFailed": "Impossibile caricare. Riprova.",
+    "required": "Questo campo è obbligatorio",
+    "invalid": "Controlla i dati inseriti"
+  },
+  "dialog": {
+    "deleteTitle": "Eliminare questo elemento?",
+    "deleteMessage": "Questa azione non può essere annullata.",
+    "discardTitle": "Ignorare le modifiche?",
+    "discardMessage": "Le modifiche non verranno salvate.",
+    "discard": "Ignora"
+  },
+  "permission": {
+    "title": "Autorizzazione necessaria",
+    "message": "Per usare questa funzione, consenti l’accesso nelle impostazioni del telefono.",
+    "openSettings": "Apri impostazioni"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "language": "Lingua",
+    "theme": "Tema",
+    "themeLight": "Chiaro",
+    "themeDark": "Scuro",
+    "themeSystem": "Come il telefono",
+    "notifications": "Notifiche",
+    "privacy": "Informativa sulla privacy",
+    "terms": "Termini di utilizzo",
+    "about": "Informazioni",
+    "version": "Versione {{version}}",
+    "rate": "Valuta l’app",
+    "support": "Contatta l’assistenza"
+  },
+  "language": {
+    "title": "Scegli la tua lingua",
+    "subtitle": "Puoi cambiarla in seguito nelle impostazioni.",
+    "search": "Cerca lingue",
+    "noMatch": "Nessuna lingua corrisponde a “{{query}}”",
+    "restartTitle": "Riavvio necessario",
+    "restartMessage": "L’app deve riavviarsi per cambiare la direzione del layout.",
+    "reopenMessage": "Chiudi e riapri l’app per completare il cambio di lingua."
+  },
+  "count": {
+    "items_one": "{{count, number}} elemento",
+    "items_many": "{{count, number}} di elementi",
+    "items_other": "{{count, number}} elementi",
+    "selected_one": "{{count, number}} selezionato",
+    "selected_many": "{{count, number}} selezionati",
+    "selected_other": "{{count, number}} selezionati"
+  },
+  "date": {
+    "today": "Oggi",
+    "yesterday": "Ieri",
+    "tomorrow": "Domani"
+  }
+}

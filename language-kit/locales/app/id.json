@@ -1,0 +1,9 @@
+{
+  "demo": {
+    "title": "Demo bahasa",
+    "intro": "Ubah bahasa untuk melihat teks, angka, tanggal, dan tata letak berubah.",
+    "today": "Hari ini {{date}}",
+    "price": "Harga: {{price}}",
+    "files_other": "{{count, number}} file siap"
+  }
+}

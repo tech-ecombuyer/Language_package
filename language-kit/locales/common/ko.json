@@ -1,0 +1,91 @@
+{
+  "action": {
+    "ok": "확인",
+    "cancel": "취소",
+    "save": "저장",
+    "delete": "삭제",
+    "edit": "수정",
+    "add": "추가",
+    "remove": "제거",
+    "close": "닫기",
+    "done": "완료",
+    "back": "뒤로",
+    "next": "다음",
+    "continue": "계속",
+    "skip": "건너뛰기",
+    "retry": "다시 시도",
+    "search": "검색",
+    "clear": "지우기",
+    "share": "공유",
+    "copy": "복사",
+    "open": "열기",
+    "yes": "예",
+    "no": "아니요",
+    "restart": "다시 시작"
+  },
+  "status": {
+    "loading": "불러오는 중…",
+    "saving": "저장 중…",
+    "saved": "저장됨",
+    "copied": "복사됨",
+    "empty": "아직 아무것도 없습니다",
+    "noResults": "결과 없음",
+    "offline": "오프라인 상태입니다"
+  },
+  "error": {
+    "title": "문제가 발생했습니다",
+    "generic": "다시 시도해 주세요.",
+    "network": "인터넷 연결을 확인하고 다시 시도해 주세요.",
+    "storageFull": "저장 공간이 부족합니다.",
+    "notFound": "찾을 수 없음",
+    "saveFailed": "저장하지 못했습니다. 다시 시도해 주세요.",
+    "loadFailed": "불러오지 못했습니다. 다시 시도해 주세요.",
+    "required": "필수 입력 항목입니다",
+    "invalid": "입력한 내용을 확인해 주세요"
+  },
+  "dialog": {
+    "deleteTitle": "삭제할까요?",
+    "deleteMessage": "이 작업은 되돌릴 수 없습니다.",
+    "discardTitle": "변경사항을 버릴까요?",
+    "discardMessage": "변경사항이 저장되지 않습니다.",
+    "discard": "버리기"
+  },
+  "permission": {
+    "title": "권한 필요",
+    "message": "이 기능을 사용하려면 휴대전화 설정에서 접근을 허용해 주세요.",
+    "openSettings": "설정 열기"
+  },
+  "settings": {
+    "title": "설정",
+    "language": "언어",
+    "theme": "테마",
+    "themeLight": "라이트",
+    "themeDark": "다크",
+    "themeSystem": "휴대전화 설정과 동일",
+    "notifications": "알림",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "about": "앱 정보",
+    "version": "버전 {{version}}",
+    "rate": "앱 평가하기",
+    "support": "고객 지원 문의"
+  },
+  "language": {
+    "title": "언어를 선택하세요",
+    "subtitle": "나중에 설정에서 바꿀 수 있습니다.",
+    "search": "언어 검색",
+    "noMatch": "“{{query}}”와 일치하는 언어가 없습니다",
+    "restartTitle": "다시 시작해야 합니다",
+    "restartMessage": "화면 방향을 바꾸려면 앱을 다시 시작해야 합니다.",
+    "reopenMessage": "언어 변경을 마치려면 앱을 닫았다가 다시 열어 주세요."
+  },
+  "count": {
+    "items_other": "{{count, number}}개 항목",
+    "selected_other": "{{count, number}}개 선택됨"
+  },
+  "date": {
+    "today": "오늘",
+    "yesterday": "어제",
+    "tomorrow": "내일"
+  }
+}

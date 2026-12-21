@@ -1,0 +1,9 @@
+{
+  "demo": {
+    "title": "语言演示",
+    "intro": "更改语言，查看文字、数字、日期和布局的变化。",
+    "today": "今天是{{date}}",
+    "price": "价格：{{price}}",
+    "files_other": "{{count, number}} 个文件已就绪"
+  }
+}

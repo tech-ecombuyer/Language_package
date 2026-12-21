@@ -1,0 +1,9 @@
+{
+  "demo": {
+    "title": "언어 데모",
+    "intro": "언어를 바꾸면 텍스트, 숫자, 날짜, 레이아웃이 함께 바뀝니다.",
+    "today": "오늘은 {{date}}입니다",
+    "price": "가격: {{price}}",
+    "files_other": "파일 {{count, number}}개 준비됨"
+  }
+}

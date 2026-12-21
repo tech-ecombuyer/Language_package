@@ -1,0 +1,93 @@
+{
+  "action": {
+    "ok": "OK",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "add": "Hinzufügen",
+    "remove": "Entfernen",
+    "close": "Schließen",
+    "done": "Fertig",
+    "back": "Zurück",
+    "next": "Weiter",
+    "continue": "Fortfahren",
+    "skip": "Überspringen",
+    "retry": "Erneut versuchen",
+    "search": "Suchen",
+    "clear": "Leeren",
+    "share": "Teilen",
+    "copy": "Kopieren",
+    "open": "Öffnen",
+    "yes": "Ja",
+    "no": "Nein",
+    "restart": "Neu starten"
+  },
+  "status": {
+    "loading": "Wird geladen…",
+    "saving": "Wird gespeichert…",
+    "saved": "Gespeichert",
+    "copied": "Kopiert",
+    "empty": "Hier ist noch nichts",
+    "noResults": "Keine Ergebnisse",
+    "offline": "Du bist offline"
+  },
+  "error": {
+    "title": "Etwas ist schiefgelaufen",
+    "generic": "Bitte versuche es erneut.",
+    "network": "Prüfe deine Internetverbindung und versuche es erneut.",
+    "storageFull": "Nicht genügend Speicherplatz.",
+    "notFound": "Nicht gefunden",
+    "saveFailed": "Speichern fehlgeschlagen. Bitte versuche es erneut.",
+    "loadFailed": "Laden fehlgeschlagen. Bitte versuche es erneut.",
+    "required": "Dieses Feld ist erforderlich",
+    "invalid": "Bitte prüfe deine Eingabe"
+  },
+  "dialog": {
+    "deleteTitle": "Wirklich löschen?",
+    "deleteMessage": "Das kann nicht rückgängig gemacht werden.",
+    "discardTitle": "Änderungen verwerfen?",
+    "discardMessage": "Deine Änderungen werden nicht gespeichert.",
+    "discard": "Verwerfen"
+  },
+  "permission": {
+    "title": "Berechtigung erforderlich",
+    "message": "Um diese Funktion zu nutzen, erlaube den Zugriff in den Einstellungen deines Telefons.",
+    "openSettings": "Einstellungen öffnen"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "theme": "Design",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "themeSystem": "Wie Telefon",
+    "notifications": "Benachrichtigungen",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "about": "Info",
+    "version": "Version {{version}}",
+    "rate": "App bewerten",
+    "support": "Support kontaktieren"
+  },
+  "language": {
+    "title": "Wähle deine Sprache",
+    "subtitle": "Du kannst das später in den Einstellungen ändern.",
+    "search": "Sprachen suchen",
+    "noMatch": "Keine Sprache passt zu “{{query}}”",
+    "restartTitle": "Neustart erforderlich",
+    "restartMessage": "Die App muss neu starten, um die Layoutrichtung zu ändern.",
+    "reopenMessage": "Schließe die App und öffne sie erneut, um den Sprachwechsel abzuschließen."
+  },
+  "count": {
+    "items_one": "{{count, number}} Element",
+    "items_other": "{{count, number}} Elemente",
+    "selected_one": "{{count, number}} ausgewählt",
+    "selected_other": "{{count, number}} ausgewählt"
+  },
+  "date": {
+    "today": "Heute",
+    "yesterday": "Gestern",
+    "tomorrow": "Morgen"
+  }
+}

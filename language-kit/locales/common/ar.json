@@ -1,0 +1,101 @@
+{
+  "action": {
+    "ok": "حسنًا",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "close": "إغلاق",
+    "done": "تم",
+    "back": "رجوع",
+    "next": "التالي",
+    "continue": "متابعة",
+    "skip": "تخطٍّ",
+    "retry": "إعادة المحاولة",
+    "search": "بحث",
+    "clear": "مسح",
+    "share": "مشاركة",
+    "copy": "نسخ",
+    "open": "فتح",
+    "yes": "نعم",
+    "no": "لا",
+    "restart": "إعادة التشغيل"
+  },
+  "status": {
+    "loading": "جارٍ التحميل…",
+    "saving": "جارٍ الحفظ…",
+    "saved": "تم الحفظ",
+    "copied": "تم النسخ",
+    "empty": "لا يوجد شيء هنا بعد",
+    "noResults": "لا توجد نتائج",
+    "offline": "أنت غير متصل بالإنترنت"
+  },
+  "error": {
+    "title": "حدث خطأ ما",
+    "generic": "يُرجى المحاولة مرة أخرى.",
+    "network": "تحقق من اتصالك بالإنترنت وحاول مرة أخرى.",
+    "storageFull": "لا توجد مساحة تخزين كافية.",
+    "notFound": "غير موجود",
+    "saveFailed": "تعذّر الحفظ. يُرجى المحاولة مرة أخرى.",
+    "loadFailed": "تعذّر التحميل. يُرجى المحاولة مرة أخرى.",
+    "required": "هذا الحقل مطلوب",
+    "invalid": "يُرجى التحقق مما أدخلته"
+  },
+  "dialog": {
+    "deleteTitle": "هل تريد الحذف؟",
+    "deleteMessage": "لا يمكن التراجع عن هذا الإجراء.",
+    "discardTitle": "هل تريد تجاهل التغييرات؟",
+    "discardMessage": "لن يتم حفظ تغييراتك.",
+    "discard": "تجاهل"
+  },
+  "permission": {
+    "title": "الإذن مطلوب",
+    "message": "لاستخدام هذه الميزة، اسمح بالوصول من إعدادات هاتفك.",
+    "openSettings": "فتح الإعدادات"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "language": "اللغة",
+    "theme": "المظهر",
+    "themeLight": "فاتح",
+    "themeDark": "داكن",
+    "themeSystem": "مثل الهاتف",
+    "notifications": "الإشعارات",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الاستخدام",
+    "about": "حول التطبيق",
+    "version": "الإصدار {{version}}",
+    "rate": "تقييم التطبيق",
+    "support": "التواصل مع الدعم"
+  },
+  "language": {
+    "title": "اختر لغتك",
+    "subtitle": "يمكنك تغييرها لاحقًا من الإعدادات.",
+    "search": "البحث عن لغة",
+    "noMatch": "لا توجد لغة تطابق “{{query}}”",
+    "restartTitle": "يلزم إعادة التشغيل",
+    "restartMessage": "يجب إعادة تشغيل التطبيق لتغيير اتجاه الواجهة.",
+    "reopenMessage": "أغلق التطبيق وافتحه مجددًا لإكمال تغيير اللغة."
+  },
+  "count": {
+    "items_zero": "{{count, number}} عنصر",
+    "items_one": "{{count, number}} عنصر",
+    "items_two": "{{count, number}} عنصران",
+    "items_few": "{{count, number}} عناصر",
+    "items_many": "{{count, number}} عنصرًا",
+    "items_other": "{{count, number}} عنصر",
+    "selected_zero": "تم تحديد {{count, number}} عنصر",
+    "selected_one": "تم تحديد {{count, number}} عنصر",
+    "selected_two": "تم تحديد {{count, number}} عنصرين",
+    "selected_few": "تم تحديد {{count, number}} عناصر",
+    "selected_many": "تم تحديد {{count, number}} عنصرًا",
+    "selected_other": "تم تحديد {{count, number}} عنصر"
+  },
+  "date": {
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "tomorrow": "غدًا"
+  }
+}

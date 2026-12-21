@@ -1,0 +1,95 @@
+{
+  "action": {
+    "ok": "OK",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "remove": "Remover",
+    "close": "Fechar",
+    "done": "Concluído",
+    "back": "Voltar",
+    "next": "Avançar",
+    "continue": "Continuar",
+    "skip": "Pular",
+    "retry": "Tentar de novo",
+    "search": "Buscar",
+    "clear": "Limpar",
+    "share": "Compartilhar",
+    "copy": "Copiar",
+    "open": "Abrir",
+    "yes": "Sim",
+    "no": "Não",
+    "restart": "Reiniciar"
+  },
+  "status": {
+    "loading": "Carregando…",
+    "saving": "Salvando…",
+    "saved": "Salvo",
+    "copied": "Copiado",
+    "empty": "Ainda não há nada aqui",
+    "noResults": "Nenhum resultado",
+    "offline": "Você está off-line"
+  },
+  "error": {
+    "title": "Algo deu errado",
+    "generic": "Tente de novo.",
+    "network": "Verifique sua conexão com a internet e tente de novo.",
+    "storageFull": "Não há espaço de armazenamento suficiente.",
+    "notFound": "Não encontrado",
+    "saveFailed": "Não foi possível salvar. Tente de novo.",
+    "loadFailed": "Não foi possível carregar. Tente de novo.",
+    "required": "Este campo é obrigatório",
+    "invalid": "Confira o que você digitou"
+  },
+  "dialog": {
+    "deleteTitle": "Excluir isto?",
+    "deleteMessage": "Essa ação não pode ser desfeita.",
+    "discardTitle": "Descartar alterações?",
+    "discardMessage": "Suas alterações não serão salvas.",
+    "discard": "Descartar"
+  },
+  "permission": {
+    "title": "Permissão necessária",
+    "message": "Para usar este recurso, permita o acesso nas configurações do celular.",
+    "openSettings": "Abrir configurações"
+  },
+  "settings": {
+    "title": "Configurações",
+    "language": "Idioma",
+    "theme": "Tema",
+    "themeLight": "Claro",
+    "themeDark": "Escuro",
+    "themeSystem": "Igual ao celular",
+    "notifications": "Notificações",
+    "privacy": "Política de privacidade",
+    "terms": "Termos de uso",
+    "about": "Sobre",
+    "version": "Versão {{version}}",
+    "rate": "Avaliar o app",
+    "support": "Falar com o suporte"
+  },
+  "language": {
+    "title": "Escolha seu idioma",
+    "subtitle": "Você pode mudar isso depois em Configurações.",
+    "search": "Buscar idiomas",
+    "noMatch": "Nenhum idioma corresponde a “{{query}}”",
+    "restartTitle": "É preciso reiniciar",
+    "restartMessage": "O app precisa reiniciar para mudar a direção do layout.",
+    "reopenMessage": "Feche o app e abra de novo para concluir a mudança de idioma."
+  },
+  "count": {
+    "items_one": "{{count, number}} item",
+    "items_many": "{{count, number}} de itens",
+    "items_other": "{{count, number}} itens",
+    "selected_one": "{{count, number}} selecionado",
+    "selected_many": "{{count, number}} selecionados",
+    "selected_other": "{{count, number}} selecionados"
+  },
+  "date": {
+    "today": "Hoje",
+    "yesterday": "Ontem",
+    "tomorrow": "Amanhã"
+  }
+}

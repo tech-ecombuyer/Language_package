@@ -1,0 +1,12 @@
+{
+  "demo": {
+    "title": "Демо языков",
+    "intro": "Смените язык, чтобы увидеть, как меняются текст, числа, даты и макет.",
+    "today": "Сегодня {{date}}",
+    "price": "Цена: {{price}}",
+    "files_one": "{{count, number}} файл готов",
+    "files_few": "{{count, number}} файла готово",
+    "files_many": "{{count, number}} файлов готово",
+    "files_other": "{{count, number}} файла готово"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "demo": {
+    "title": "Démo des langues",
+    "intro": "Changez de langue pour voir le texte, les nombres, les dates et la mise en page s’adapter.",
+    "today": "Nous sommes le {{date}}",
+    "price": "Prix : {{price}}",
+    "files_one": "{{count, number}} fichier prêt",
+    "files_many": "{{count, number}} de fichiers prêts",
+    "files_other": "{{count, number}} fichiers prêts"
+  }
+}

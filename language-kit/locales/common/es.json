@@ -1,0 +1,95 @@
+{
+  "action": {
+    "ok": "Aceptar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Añadir",
+    "remove": "Quitar",
+    "close": "Cerrar",
+    "done": "Listo",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "continue": "Continuar",
+    "skip": "Omitir",
+    "retry": "Reintentar",
+    "search": "Buscar",
+    "clear": "Borrar",
+    "share": "Compartir",
+    "copy": "Copiar",
+    "open": "Abrir",
+    "yes": "Sí",
+    "no": "No",
+    "restart": "Reiniciar"
+  },
+  "status": {
+    "loading": "Cargando…",
+    "saving": "Guardando…",
+    "saved": "Guardado",
+    "copied": "Copiado",
+    "empty": "Aún no hay nada aquí",
+    "noResults": "Sin resultados",
+    "offline": "Sin conexión"
+  },
+  "error": {
+    "title": "Algo salió mal",
+    "generic": "Inténtalo de nuevo.",
+    "network": "Comprueba tu conexión a internet e inténtalo de nuevo.",
+    "storageFull": "No hay suficiente espacio de almacenamiento.",
+    "notFound": "No encontrado",
+    "saveFailed": "No se pudo guardar. Inténtalo de nuevo.",
+    "loadFailed": "No se pudo cargar. Inténtalo de nuevo.",
+    "required": "Este campo es obligatorio",
+    "invalid": "Revisa lo que has escrito"
+  },
+  "dialog": {
+    "deleteTitle": "¿Eliminar esto?",
+    "deleteMessage": "Esta acción no se puede deshacer.",
+    "discardTitle": "¿Descartar los cambios?",
+    "discardMessage": "Tus cambios no se guardarán.",
+    "discard": "Descartar"
+  },
+  "permission": {
+    "title": "Permiso necesario",
+    "message": "Para usar esta función, permite el acceso en los ajustes del teléfono.",
+    "openSettings": "Abrir ajustes"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "language": "Idioma",
+    "theme": "Tema",
+    "themeLight": "Claro",
+    "themeDark": "Oscuro",
+    "themeSystem": "Igual que el teléfono",
+    "notifications": "Notificaciones",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "about": "Acerca de",
+    "version": "Versión {{version}}",
+    "rate": "Valorar la aplicación",
+    "support": "Contactar con soporte"
+  },
+  "language": {
+    "title": "Elige tu idioma",
+    "subtitle": "Puedes cambiarlo más tarde en Ajustes.",
+    "search": "Buscar idiomas",
+    "noMatch": "Ningún idioma coincide con “{{query}}”",
+    "restartTitle": "Es necesario reiniciar",
+    "restartMessage": "La aplicación debe reiniciarse para cambiar la dirección del diseño.",
+    "reopenMessage": "Cierra la aplicación y vuelve a abrirla para terminar de cambiar el idioma."
+  },
+  "count": {
+    "items_one": "{{count, number}} elemento",
+    "items_many": "{{count, number}} de elementos",
+    "items_other": "{{count, number}} elementos",
+    "selected_one": "{{count, number}} seleccionado",
+    "selected_many": "{{count, number}} seleccionados",
+    "selected_other": "{{count, number}} seleccionados"
+  },
+  "date": {
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "tomorrow": "Mañana"
+  }
+}

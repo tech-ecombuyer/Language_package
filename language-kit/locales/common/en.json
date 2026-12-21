@@ -1,0 +1,93 @@
+{
+  "action": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "remove": "Remove",
+    "close": "Close",
+    "done": "Done",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue",
+    "skip": "Skip",
+    "retry": "Try again",
+    "search": "Search",
+    "clear": "Clear",
+    "share": "Share",
+    "copy": "Copy",
+    "open": "Open",
+    "yes": "Yes",
+    "no": "No",
+    "restart": "Restart"
+  },
+  "status": {
+    "loading": "Loading…",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "copied": "Copied",
+    "empty": "Nothing here yet",
+    "noResults": "No results",
+    "offline": "You're offline"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "generic": "Please try again.",
+    "network": "Check your internet connection and try again.",
+    "storageFull": "Not enough storage space.",
+    "notFound": "Not found",
+    "saveFailed": "Couldn't save. Please try again.",
+    "loadFailed": "Couldn't load. Please try again.",
+    "required": "This field is required",
+    "invalid": "Please check what you entered"
+  },
+  "dialog": {
+    "deleteTitle": "Delete this?",
+    "deleteMessage": "This can't be undone.",
+    "discardTitle": "Discard changes?",
+    "discardMessage": "Your changes won't be saved.",
+    "discard": "Discard"
+  },
+  "permission": {
+    "title": "Permission needed",
+    "message": "To use this feature, allow access in your phone's settings.",
+    "openSettings": "Open settings"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "Same as phone",
+    "notifications": "Notifications",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "about": "About",
+    "version": "Version {{version}}",
+    "rate": "Rate this app",
+    "support": "Contact support"
+  },
+  "language": {
+    "title": "Choose your language",
+    "subtitle": "You can change this later in Settings.",
+    "search": "Search languages",
+    "noMatch": "No language matches “{{query}}”",
+    "restartTitle": "Restart needed",
+    "restartMessage": "The app needs to restart to change the layout direction.",
+    "reopenMessage": "Close the app and open it again to finish changing the language."
+  },
+  "count": {
+    "items_one": "{{count, number}} item",
+    "items_other": "{{count, number}} items",
+    "selected_one": "{{count, number}} selected",
+    "selected_other": "{{count, number}} selected"
+  },
+  "date": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "tomorrow": "Tomorrow"
+  }
+}

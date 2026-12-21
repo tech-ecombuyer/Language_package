@@ -1,0 +1,95 @@
+{
+  "action": {
+    "ok": "OK",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "remove": "Retirer",
+    "close": "Fermer",
+    "done": "Terminé",
+    "back": "Retour",
+    "next": "Suivant",
+    "continue": "Continuer",
+    "skip": "Passer",
+    "retry": "Réessayer",
+    "search": "Rechercher",
+    "clear": "Effacer",
+    "share": "Partager",
+    "copy": "Copier",
+    "open": "Ouvrir",
+    "yes": "Oui",
+    "no": "Non",
+    "restart": "Redémarrer"
+  },
+  "status": {
+    "loading": "Chargement…",
+    "saving": "Enregistrement…",
+    "saved": "Enregistré",
+    "copied": "Copié",
+    "empty": "Rien ici pour l’instant",
+    "noResults": "Aucun résultat",
+    "offline": "Vous êtes hors ligne"
+  },
+  "error": {
+    "title": "Un problème est survenu",
+    "generic": "Veuillez réessayer.",
+    "network": "Vérifiez votre connexion Internet et réessayez.",
+    "storageFull": "Espace de stockage insuffisant.",
+    "notFound": "Introuvable",
+    "saveFailed": "Enregistrement impossible. Veuillez réessayer.",
+    "loadFailed": "Chargement impossible. Veuillez réessayer.",
+    "required": "Ce champ est obligatoire",
+    "invalid": "Vérifiez votre saisie"
+  },
+  "dialog": {
+    "deleteTitle": "Supprimer cet élément ?",
+    "deleteMessage": "Cette action est irréversible.",
+    "discardTitle": "Abandonner les modifications ?",
+    "discardMessage": "Vos modifications ne seront pas enregistrées.",
+    "discard": "Abandonner"
+  },
+  "permission": {
+    "title": "Autorisation requise",
+    "message": "Pour utiliser cette fonctionnalité, autorisez l’accès dans les réglages du téléphone.",
+    "openSettings": "Ouvrir les réglages"
+  },
+  "settings": {
+    "title": "Réglages",
+    "language": "Langue",
+    "theme": "Thème",
+    "themeLight": "Clair",
+    "themeDark": "Sombre",
+    "themeSystem": "Comme le téléphone",
+    "notifications": "Notifications",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "about": "À propos",
+    "version": "Version {{version}}",
+    "rate": "Noter l’application",
+    "support": "Contacter l’assistance"
+  },
+  "language": {
+    "title": "Choisissez votre langue",
+    "subtitle": "Vous pourrez la modifier plus tard dans les réglages.",
+    "search": "Rechercher une langue",
+    "noMatch": "Aucune langue ne correspond à “{{query}}”",
+    "restartTitle": "Redémarrage nécessaire",
+    "restartMessage": "L’application doit redémarrer pour changer le sens de l’affichage.",
+    "reopenMessage": "Fermez l’application puis rouvrez-la pour terminer le changement de langue."
+  },
+  "count": {
+    "items_one": "{{count, number}} élément",
+    "items_many": "{{count, number}} d’éléments",
+    "items_other": "{{count, number}} éléments",
+    "selected_one": "{{count, number}} sélectionné",
+    "selected_many": "{{count, number}} sélectionnés",
+    "selected_other": "{{count, number}} sélectionnés"
+  },
+  "date": {
+    "today": "Aujourd’hui",
+    "yesterday": "Hier",
+    "tomorrow": "Demain"
+  }
+}

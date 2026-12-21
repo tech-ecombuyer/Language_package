@@ -1,0 +1,14 @@
+{
+  "demo": {
+    "title": "تجربة اللغات",
+    "intro": "غيّر اللغة لترى تحديث النصوص والأرقام والتواريخ والتخطيط.",
+    "today": "اليوم هو {{date}}",
+    "price": "السعر: {{price}}",
+    "files_zero": "{{count, number}} ملف جاهز",
+    "files_one": "{{count, number}} ملف جاهز",
+    "files_two": "{{count, number}} ملفان جاهزان",
+    "files_few": "{{count, number}} ملفات جاهزة",
+    "files_many": "{{count, number}} ملفًا جاهزًا",
+    "files_other": "{{count, number}} ملف جاهز"
+  }
+}

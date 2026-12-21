@@ -1,0 +1,9 @@
+{
+  "demo": {
+    "title": "Bản demo ngôn ngữ",
+    "intro": "Đổi ngôn ngữ để xem văn bản, số, ngày tháng và bố cục thay đổi.",
+    "today": "Hôm nay là {{date}}",
+    "price": "Giá: {{price}}",
+    "files_other": "{{count, number}} tệp đã sẵn sàng"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "action": {
+    "ok": "Oke",
+    "cancel": "Batal",
+    "save": "Simpan",
+    "delete": "Hapus",
+    "edit": "Edit",
+    "add": "Tambah",
+    "remove": "Keluarkan",
+    "close": "Tutup",
+    "done": "Selesai",
+    "back": "Kembali",
+    "next": "Berikutnya",
+    "continue": "Lanjutkan",
+    "skip": "Lewati",
+    "retry": "Coba lagi",
+    "search": "Cari",
+    "clear": "Bersihkan",
+    "share": "Bagikan",
+    "copy": "Salin",
+    "open": "Buka",
+    "yes": "Ya",
+    "no": "Tidak",
+    "restart": "Mulai ulang"
+  },
+  "status": {
+    "loading": "Memuat…",
+    "saving": "Menyimpan…",
+    "saved": "Tersimpan",
+    "copied": "Disalin",
+    "empty": "Belum ada apa pun di sini",
+    "noResults": "Tidak ada hasil",
+    "offline": "Anda sedang offline"
+  },
+  "error": {
+    "title": "Terjadi kesalahan",
+    "generic": "Silakan coba lagi.",
+    "network": "Periksa koneksi internet Anda, lalu coba lagi.",
+    "storageFull": "Ruang penyimpanan tidak cukup.",
+    "notFound": "Tidak ditemukan",
+    "saveFailed": "Gagal menyimpan. Silakan coba lagi.",
+    "loadFailed": "Gagal memuat. Silakan coba lagi.",
+    "required": "Kolom ini wajib diisi",
+    "invalid": "Periksa kembali isian Anda"
+  },
+  "dialog": {
+    "deleteTitle": "Hapus ini?",
+    "deleteMessage": "Tindakan ini tidak dapat dibatalkan.",
+    "discardTitle": "Buang perubahan?",
+    "discardMessage": "Perubahan Anda tidak akan disimpan.",
+    "discard": "Buang"
+  },
+  "permission": {
+    "title": "Perlu izin",
+    "message": "Untuk memakai fitur ini, izinkan akses di setelan ponsel Anda.",
+    "openSettings": "Buka setelan"
+  },
+  "settings": {
+    "title": "Setelan",
+    "language": "Bahasa",
+    "theme": "Tema",
+    "themeLight": "Terang",
+    "themeDark": "Gelap",
+    "themeSystem": "Sama seperti ponsel",
+    "notifications": "Notifikasi",
+    "privacy": "Kebijakan privasi",
+    "terms": "Ketentuan penggunaan",
+    "about": "Tentang",
+    "version": "Versi {{version}}",
+    "rate": "Beri nilai aplikasi ini",
+    "support": "Hubungi dukungan"
+  },
+  "language": {
+    "title": "Pilih bahasa Anda",
+    "subtitle": "Anda bisa mengubahnya nanti di Setelan.",
+    "search": "Cari bahasa",
+    "noMatch": "Tidak ada bahasa yang cocok dengan “{{query}}”",
+    "restartTitle": "Perlu mulai ulang",
+    "restartMessage": "Aplikasi perlu dimulai ulang untuk mengubah arah tata letak.",
+    "reopenMessage": "Tutup aplikasi lalu buka lagi untuk menyelesaikan perubahan bahasa."
+  },
+  "count": {
+    "items_other": "{{count, number}} item",
+    "selected_other": "{{count, number}} dipilih"
+  },
+  "date": {
+    "today": "Hari ini",
+    "yesterday": "Kemarin",
+    "tomorrow": "Besok"
+  }
+}

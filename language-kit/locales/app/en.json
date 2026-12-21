@@ -1,0 +1,10 @@
+{
+  "demo": {
+    "title": "Language demo",
+    "intro": "Change the language to see the text, numbers, dates and layout update.",
+    "today": "Today is {{date}}",
+    "price": "Price: {{price}}",
+    "files_one": "{{count, number}} file ready",
+    "files_other": "{{count, number}} files ready"
+  }
+}

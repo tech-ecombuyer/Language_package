@@ -1,0 +1,93 @@
+{
+  "action": {
+    "ok": "Tamam",
+    "cancel": "İptal",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "remove": "Kaldır",
+    "close": "Kapat",
+    "done": "Bitti",
+    "back": "Geri",
+    "next": "İleri",
+    "continue": "Devam et",
+    "skip": "Atla",
+    "retry": "Tekrar dene",
+    "search": "Ara",
+    "clear": "Temizle",
+    "share": "Paylaş",
+    "copy": "Kopyala",
+    "open": "Aç",
+    "yes": "Evet",
+    "no": "Hayır",
+    "restart": "Yeniden başlat"
+  },
+  "status": {
+    "loading": "Yükleniyor…",
+    "saving": "Kaydediliyor…",
+    "saved": "Kaydedildi",
+    "copied": "Kopyalandı",
+    "empty": "Burada henüz bir şey yok",
+    "noResults": "Sonuç yok",
+    "offline": "Çevrimdışısınız"
+  },
+  "error": {
+    "title": "Bir sorun oluştu",
+    "generic": "Lütfen tekrar deneyin.",
+    "network": "İnternet bağlantınızı kontrol edip tekrar deneyin.",
+    "storageFull": "Yeterli depolama alanı yok.",
+    "notFound": "Bulunamadı",
+    "saveFailed": "Kaydedilemedi. Lütfen tekrar deneyin.",
+    "loadFailed": "Yüklenemedi. Lütfen tekrar deneyin.",
+    "required": "Bu alan zorunludur",
+    "invalid": "Lütfen girdiğiniz bilgileri kontrol edin"
+  },
+  "dialog": {
+    "deleteTitle": "Silinsin mi?",
+    "deleteMessage": "Bu işlem geri alınamaz.",
+    "discardTitle": "Değişikliklerden vazgeçilsin mi?",
+    "discardMessage": "Değişiklikleriniz kaydedilmeyecek.",
+    "discard": "Kaydetme"
+  },
+  "permission": {
+    "title": "İzin gerekiyor",
+    "message": "Bu özelliği kullanmak için telefon ayarlarından erişime izin verin.",
+    "openSettings": "Ayarları aç"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Dil",
+    "theme": "Tema",
+    "themeLight": "Açık",
+    "themeDark": "Koyu",
+    "themeSystem": "Telefonla aynı",
+    "notifications": "Bildirimler",
+    "privacy": "Gizlilik politikası",
+    "terms": "Kullanım koşulları",
+    "about": "Hakkında",
+    "version": "Sürüm {{version}}",
+    "rate": "Uygulamayı değerlendir",
+    "support": "Destek ile iletişime geç"
+  },
+  "language": {
+    "title": "Dilinizi seçin",
+    "subtitle": "Bunu daha sonra Ayarlar’dan değiştirebilirsiniz.",
+    "search": "Dil ara",
+    "noMatch": "“{{query}}” ile eşleşen dil yok",
+    "restartTitle": "Yeniden başlatma gerekiyor",
+    "restartMessage": "Düzenin yönünü değiştirmek için uygulamanın yeniden başlatılması gerekiyor.",
+    "reopenMessage": "Dil değişikliğini tamamlamak için uygulamayı kapatıp yeniden açın."
+  },
+  "count": {
+    "items_one": "{{count, number}} öğe",
+    "items_other": "{{count, number}} öğe",
+    "selected_one": "{{count, number}} öğe seçildi",
+    "selected_other": "{{count, number}} öğe seçildi"
+  },
+  "date": {
+    "today": "Bugün",
+    "yesterday": "Dün",
+    "tomorrow": "Yarın"
+  }
+}

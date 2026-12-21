@@ -1,0 +1,10 @@
+{
+  "demo": {
+    "title": "Dil demosu",
+    "intro": "Metnin, sayıların, tarihlerin ve düzenin nasıl değiştiğini görmek için dili değiştirin.",
+    "today": "Bugün {{date}}",
+    "price": "Fiyat: {{price}}",
+    "files_one": "{{count, number}} dosya hazır",
+    "files_other": "{{count, number}} dosya hazır"
+  }
+}

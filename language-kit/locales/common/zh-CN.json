@@ -1,0 +1,91 @@
+{
+  "action": {
+    "ok": "确定",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "add": "添加",
+    "remove": "移除",
+    "close": "关闭",
+    "done": "完成",
+    "back": "返回",
+    "next": "下一步",
+    "continue": "继续",
+    "skip": "跳过",
+    "retry": "重试",
+    "search": "搜索",
+    "clear": "清除",
+    "share": "分享",
+    "copy": "复制",
+    "open": "打开",
+    "yes": "是",
+    "no": "否",
+    "restart": "重启"
+  },
+  "status": {
+    "loading": "正在加载…",
+    "saving": "正在保存…",
+    "saved": "已保存",
+    "copied": "已复制",
+    "empty": "这里还没有内容",
+    "noResults": "没有结果",
+    "offline": "当前处于离线状态"
+  },
+  "error": {
+    "title": "出了点问题",
+    "generic": "请重试。",
+    "network": "请检查网络连接，然后重试。",
+    "storageFull": "存储空间不足。",
+    "notFound": "未找到",
+    "saveFailed": "无法保存，请重试。",
+    "loadFailed": "无法加载，请重试。",
+    "required": "此项为必填项",
+    "invalid": "请检查输入的内容"
+  },
+  "dialog": {
+    "deleteTitle": "要删除吗？",
+    "deleteMessage": "此操作无法撤消。",
+    "discardTitle": "放弃更改？",
+    "discardMessage": "您的更改将不会保存。",
+    "discard": "放弃"
+  },
+  "permission": {
+    "title": "需要权限",
+    "message": "要使用此功能，请在手机设置中允许访问。",
+    "openSettings": "打开设置"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "theme": "主题",
+    "themeLight": "浅色",
+    "themeDark": "深色",
+    "themeSystem": "跟随手机",
+    "notifications": "通知",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "about": "关于",
+    "version": "版本 {{version}}",
+    "rate": "为应用评分",
+    "support": "联系客服"
+  },
+  "language": {
+    "title": "选择您的语言",
+    "subtitle": "您以后可以在设置中更改。",
+    "search": "搜索语言",
+    "noMatch": "没有与“{{query}}”匹配的语言",
+    "restartTitle": "需要重启",
+    "restartMessage": "应用需要重启才能更改布局方向。",
+    "reopenMessage": "请关闭应用并重新打开，以完成语言更改。"
+  },
+  "count": {
+    "items_other": "{{count, number}} 个项目",
+    "selected_other": "已选择 {{count, number}} 项"
+  },
+  "date": {
+    "today": "今天",
+    "yesterday": "昨天",
+    "tomorrow": "明天"
+  }
+}

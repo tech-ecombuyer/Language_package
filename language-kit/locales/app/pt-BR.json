@@ -1,0 +1,11 @@
+{
+  "demo": {
+    "title": "Demonstração de idiomas",
+    "intro": "Mude o idioma para ver o texto, os números, as datas e o layout mudarem.",
+    "today": "Hoje é {{date}}",
+    "price": "Preço: {{price}}",
+    "files_one": "{{count, number}} arquivo pronto",
+    "files_many": "{{count, number}} de arquivos prontos",
+    "files_other": "{{count, number}} arquivos prontos"
+  }
+}
