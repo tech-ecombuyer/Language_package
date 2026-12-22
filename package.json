@@ -1,17 +1,45 @@
 {
-  "name": "language-kit-demo",
+  "name": "@ecombuyer/language-kit",
   "version": "1.0.0",
   "private": true,
-  "main": "index.ts",
+  "description": "20 languages for Expo apps: language picker, saved choice, right-to-left layout, plurals and locale formatting",
+  "license": "UNLICENSED",
+  "react-native": "language-kit/index.ts",
+  "types": "language-kit/index.ts",
+  "exports": {
+    ".": {
+      "types": "./language-kit/index.ts",
+      "default": "./language-kit/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "check-languages": "language-kit/scripts/check-translations.mjs"
+  },
+  "files": [
+    "language-kit"
+  ],
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
-    "check:languages": "node language-kit/scripts/check-translations.mjs",
+    "check:languages": "node language-kit/scripts/check-translations.mjs locales",
     "test": "node --test \"test/**/*.test.mjs\"",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "pack": "npm pack --pack-destination dist"
   },
-  "dependencies": {
+  "peerDependencies": {
+    "@react-native-async-storage/async-storage": ">=2",
+    "expo": ">=54",
+    "expo-localization": ">=17",
+    "i18next": ">=25",
+    "intl-pluralrules": ">=2",
+    "react": ">=19",
+    "react-i18next": ">=15",
+    "react-native": ">=0.80",
+    "react-native-safe-area-context": ">=5"
+  },
+  "devDependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
     "expo": "~58.1.1",
     "expo-localization": "~58.0.5",
@@ -21,9 +49,7 @@
     "react": "19.3.0",
     "react-i18next": "^18.0.3",
     "react-native": "0.88.2",
-    "react-native-safe-area-context": "~5.11.1"
-  },
-  "devDependencies": {
+    "react-native-safe-area-context": "~5.11.1",
     "@types/react": "~19.3.0",
     "typescript": "~6.0.3"
   }

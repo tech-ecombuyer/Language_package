@@ -1,4 +1,5 @@
-// Every file is bundled with the app, so all languages work offline.
+// The shared words (buttons, errors, settings) for every language. Bundled, so they work offline.
+// Each app's own text is passed to <LanguageProvider appTexts={...}>.
 import type { LanguageCode } from './config';
 import common_en from './locales/common/en.json';
 import common_hi from './locales/common/hi.json';
@@ -20,46 +21,28 @@ import common_th from './locales/common/th.json';
 import common_ja from './locales/common/ja.json';
 import common_ko from './locales/common/ko.json';
 import common_zhCN from './locales/common/zh-CN.json';
-import app_en from './locales/app/en.json';
-import app_hi from './locales/app/hi.json';
-import app_ta from './locales/app/ta.json';
-import app_te from './locales/app/te.json';
-import app_bn from './locales/app/bn.json';
-import app_ur from './locales/app/ur.json';
-import app_ar from './locales/app/ar.json';
-import app_es from './locales/app/es.json';
-import app_ptBR from './locales/app/pt-BR.json';
-import app_fr from './locales/app/fr.json';
-import app_de from './locales/app/de.json';
-import app_it from './locales/app/it.json';
-import app_ru from './locales/app/ru.json';
-import app_tr from './locales/app/tr.json';
-import app_id from './locales/app/id.json';
-import app_vi from './locales/app/vi.json';
-import app_th from './locales/app/th.json';
-import app_ja from './locales/app/ja.json';
-import app_ko from './locales/app/ko.json';
-import app_zhCN from './locales/app/zh-CN.json';
 
-export const resources = {
-  en: { common: common_en, app: app_en },
-  hi: { common: common_hi, app: app_hi },
-  ta: { common: common_ta, app: app_ta },
-  te: { common: common_te, app: app_te },
-  bn: { common: common_bn, app: app_bn },
-  ur: { common: common_ur, app: app_ur },
-  ar: { common: common_ar, app: app_ar },
-  es: { common: common_es, app: app_es },
-  'pt-BR': { common: common_ptBR, app: app_ptBR },
-  fr: { common: common_fr, app: app_fr },
-  de: { common: common_de, app: app_de },
-  it: { common: common_it, app: app_it },
-  ru: { common: common_ru, app: app_ru },
-  tr: { common: common_tr, app: app_tr },
-  id: { common: common_id, app: app_id },
-  vi: { common: common_vi, app: app_vi },
-  th: { common: common_th, app: app_th },
-  ja: { common: common_ja, app: app_ja },
-  ko: { common: common_ko, app: app_ko },
-  'zh-CN': { common: common_zhCN, app: app_zhCN },
-} satisfies Record<LanguageCode, { common: object; app: object }>;
+export type CommonTexts = typeof common_en;
+
+export const commonTexts = {
+  en: common_en,
+  hi: common_hi,
+  ta: common_ta,
+  te: common_te,
+  bn: common_bn,
+  ur: common_ur,
+  ar: common_ar,
+  es: common_es,
+  'pt-BR': common_ptBR,
+  fr: common_fr,
+  de: common_de,
+  it: common_it,
+  ru: common_ru,
+  tr: common_tr,
+  id: common_id,
+  vi: common_vi,
+  th: common_th,
+  ja: common_ja,
+  ko: common_ko,
+  'zh-CN': common_zhCN,
+} satisfies Record<LanguageCode, object>; // Plural forms differ by language, so only English has the exact shape

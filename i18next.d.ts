@@ -1,12 +1,12 @@
+// Demo app: makes t('...') keys type-checked. Each app keeps a file like this next to its own texts.
 import 'i18next';
 
-import type app from './locales/app/en.json';
-import type common from './locales/common/en.json';
+import type { CommonTexts } from './language-kit';
+import type app from './locales/en.json';
 
-// Makes t('...') keys type-checked against the English files.
 declare module 'i18next' {
   interface CustomTypeOptions {
     defaultNS: 'app';
-    resources: { app: typeof app; common: typeof common };
+    resources: { app: typeof app; common: CommonTexts };
   }
 }

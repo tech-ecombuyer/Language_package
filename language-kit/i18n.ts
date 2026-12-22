@@ -9,11 +9,13 @@ import { initReactI18next } from 'react-i18next';
 
 import { DEFAULT_LANGUAGE, isLanguageCode, isRtlLanguage, pickDeviceLanguage, type LanguageCode } from './config';
 import { formatNumber } from './format';
-import { resources } from './resources';
+import { commonTexts } from './resources';
 
 const STORAGE_KEY = 'language-kit.language';
 
 const deviceLanguage = () => pickDeviceLanguage(getLocales().map((l) => l.languageTag));
+
+const resources = Object.fromEntries(Object.entries(commonTexts).map(([code, common]) => [code, { common }]));
 
 void i18n.use(initReactI18next).init({
   resources,
@@ -28,6 +30,21 @@ void i18n.use(initReactI18next).init({
 
 // {{count, number}} follows the same locale rules as formatNumber()
 i18n.services.formatter?.add('number', (value: number) => formatNumber(value));
+
+/** One app's own text: one object per language, each read from that language's JSON file. */
+export type AppTexts = Record<LanguageCode, object>;
+
+let registered: AppTexts | null = null;
+
+/**
+ * Adds the app's own text (the "app" namespace). LanguageProvider calls this for you; call it
+ * yourself only where the provider does not run, such as in tests or a background task.
+ */
+export function registerAppTexts(texts: AppTexts): void {
+  if (texts === registered) return;
+  for (const [code, app] of Object.entries(texts)) i18n.addResourceBundle(code, 'app', app, true, true);
+  registered = texts;
+}
 
 export const currentLanguage = (): LanguageCode =>
   isLanguageCode(i18n.language) ? i18n.language : DEFAULT_LANGUAGE;

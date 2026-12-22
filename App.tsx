@@ -1,4 +1,4 @@
-// Demo host for the kit. A real app keeps its own App.tsx and copies only the language-kit folder.
+// Demo host for the kit. A real app installs the package and imports from '@ecombuyer/language-kit'.
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -15,6 +15,7 @@ import {
   LanguageProvider,
   LANGUAGES,
 } from './language-kit';
+import { appTexts } from './locales';
 
 const COUNTS = [0, 1, 2, 3, 11, 100, 1000000];
 
@@ -68,7 +69,7 @@ export default function App() {
   return (
     <SafeAreaProvider>
       <StatusBar style="auto" />
-      <LanguageProvider>
+      <LanguageProvider appTexts={appTexts}>
         <Home />
       </LanguageProvider>
     </SafeAreaProvider>
