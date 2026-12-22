@@ -144,3 +144,22 @@ test('the checker runs from an installed copy, with an app folder', () => {
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('the Android kit lists the same 20 languages as config.ts', () => {
+  const kotlin = readFileSync(path.join(ROOT, 'android-kit/src/main/java/com/ecombuyer/languagekit/Languages.kt'), 'utf8');
+  const rows = [...kotlin.matchAll(/KitLanguage\("([^"]+)", "([^"]+)", "([^"]+)"(, isRtl = true)?\)/g)].map((m) => ({
+    code: m[1],
+    nativeName: m[2],
+    englishName: m[3],
+    rtl: Boolean(m[4]),
+  }));
+  assert.deepEqual(rows, LANGUAGES.map(({ code, nativeName, englishName, rtl }) => ({ code, nativeName, englishName, rtl })));
+});
+
+test('the Android kit texts are up to date with the shared JSON', async () => {
+  const { buildAll } = await import('../language-kit/scripts/build-android-strings.mjs');
+  for (const { file, xml } of buildAll()) {
+    assert.equal(readFileSync(file, 'utf8'), xml, `${path.relative(ROOT, file)} is out of date: run npm run build:android-strings`);
+    assert.doesNotMatch(xml, /\{\{/, `${file} still has an i18next placeholder`);
+  }
+});

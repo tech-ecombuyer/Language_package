@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The app must also have android:supportsRtl="true" and, below Android 13, AppCompat's
+         autoStoreLocales service. See README.md. -->
+</manifest>
